@@ -2,7 +2,7 @@
 
 一桶牛奶，换一个会跟着你跑、替你出拳、打赢还要摆手势的伙伴。
 
-**[下载奶蛙 1.2.1 · Fabric 版](https://github.com/blackbluezyk/naiwa-fabric/releases/tag/v1.2.1)** ｜ [所有版本](https://github.com/blackbluezyk/naiwa-fabric/releases)
+**[⬇ 直接下载奶蛙 1.2.1（JAR）](https://github.com/blackbluezyk/naiwa-fabric/releases/download/v1.2.1/naiwa-1.2.1%2B26.4.jar)** ｜ [本版说明](https://github.com/blackbluezyk/naiwa-fabric/releases/tag/v1.2.1) ｜ [所有版本](https://github.com/blackbluezyk/naiwa-fabric/releases)
 
 > 在发布页的 **Assets** 下选择 `naiwa-1.2.1+26.4.jar`，不用解压。GitHub 自动生成的 **Source code** 压缩包不是可安装的模组文件。
 
@@ -46,6 +46,10 @@ adfcf77d9e61bdf400cfa25c0908c27a9592a6145ca2dccb219114468ce9e1bc
 ```
 
 </details>
+
+## 发布范围
+
+本项目只发布可安装的模组文件，供个人下载和游玩。**不提供模组源码，不授权修改或二次分发。** 如果想推荐给朋友，请分享本仓库或发布页链接。
 
 ---
 
